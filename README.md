@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Krishna Kumar Bharti
+# 👋 Hi, I'm Rahul Kumar
 
 🎓 BCA Student · 💻 Web Developer · 🇮🇳 India
 
